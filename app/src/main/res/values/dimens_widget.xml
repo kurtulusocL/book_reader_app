@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home screen widget (a 4 x 2 widget that can be made larger or smaller). -->
+    <dimen name="widget_min_width">250dp</dimen>
+    <dimen name="widget_min_height">110dp</dimen>
+    <dimen name="widget_corner_radius">20dp</dimen>
+    <dimen name="widget_padding">8dp</dimen>
+    <dimen name="widget_cover_size">88dp</dimen>
+    <dimen name="widget_text_margin">10dp</dimen>
+    <dimen name="widget_controls_margin">2dp</dimen>
+    <dimen name="widget_button_height">36dp</dimen>
+    <dimen name="widget_button_padding">6dp</dimen>
+    <dimen name="widget_title_text_size">14sp</dimen>
+    <dimen name="widget_subtitle_text_size">12sp</dimen>
+</resources>

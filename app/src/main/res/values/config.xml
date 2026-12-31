@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A PDF with fewer text characters than this in total is treated as a scanned (image only) document. -->
+    <integer name="pdf_min_text_chars">20</integer>
+
+    <!-- A line shorter than this percentage of the longest line that ends a sentence closes a paragraph. -->
+    <integer name="pdf_paragraph_short_line_percent">70</integer>
+
+    <!-- How many leading bytes of an added file are scanned for its signature ("%PDF-"). -->
+    <integer name="book_header_scan_bytes">1024</integer>
+
+    <!-- EPUB and text books are cut into virtual pages of about this many characters (a paragraph is never split). -->
+    <integer name="text_page_chars">3000</integer>
+
+    <!-- Text files that are not valid UTF-8 are read with this character set (Turkish Windows). -->
+    <string name="txt_fallback_charset" translatable="false">windows-1254</string>
+
+    <!-- Text files larger than this many bytes are refused (30 MB). -->
+    <integer name="txt_max_bytes">31457280</integer>
+
+    <!-- A text file whose blank lines are fewer than this percentage of its lines is treated as hard-wrapped. -->
+    <integer name="txt_wrapped_blank_line_percent">2</integer>
+
+    <!-- Folder inside the app's private storage that holds the copied books. -->
+    <string name="books_directory" translatable="false">books</string>
+    <string name="covers_directory" translatable="false">covers</string>
+
+    <!-- File name of the library database (books, reading positions and cached page text). -->
+    <string name="database_name" translatable="false">bookreader.db</string>
+
+    <!-- The cached page text of a book that has not been listened to for this many days is deleted.
+         The book itself and its reading position are kept; the text is simply extracted again when needed. -->
+    <integer name="book_cache_ttl_days">3</integer>
+
+    <!-- Increase this number whenever text extraction or cleaning changes. Cached text with another number is discarded. -->
+    <integer name="text_cache_version">1</integer>
+
+    <!-- Language detection: this many pages spread over the book are sampled when a book is added. -->
+    <integer name="language_sample_pages">5</integer>
+
+    <!-- A sampled page must have at least this many characters; otherwise the following pages are tried. -->
+    <integer name="language_min_page_chars">200</integer>
+
+    <!-- How many pages after a sample position are tried to find one with enough text. -->
+    <integer name="language_max_page_scan">8</integer>
+
+    <!-- Only this many characters of each sampled page are examined. -->
+    <integer name="language_sample_chars_per_page">2000</integer>
+
+    <!-- Fewer words than this in the whole sample: the language is not guessed. -->
+    <integer name="language_min_words">50</integer>
+
+    <!-- The best language must make up at least this percentage of the words with its common words. -->
+    <integer name="language_min_stop_word_percent">10</integer>
+
+    <!-- Speech speed limits, as percentages of the normal speed (100 = normal). The range must be a multiple of the step. -->
+    <integer name="speech_rate_min_percent">50</integer>
+    <integer name="speech_rate_max_percent">250</integer>
+    <integer name="speech_rate_step_percent">10</integer>
+    <integer name="speech_rate_default_percent">100</integer>
+
+    <!-- Silence between two paragraphs, in milliseconds. -->
+    <integer name="speech_paragraph_pause_ms">450</integer>
+    <!-- Silence before the first sentence of every start or resume; lets the audio output settle (avoids a crackle). -->
+    <integer name="speech_start_silence_ms">300</integer>
+
+    <!-- A longer sentence is spoken in pieces of at most this many characters (the speech engine limit is 4000). -->
+    <integer name="speech_max_chunk_chars">1500</integer>
+
+    <!-- Name of the file that stores the speech speed and the chosen voices. -->
+    <string name="settings_file_name" translatable="false">playback_settings</string>
+
+    <!-- Search in a book: stops after this many matches; each match shows this many characters around it;
+         shorter queries are not searched. -->
+    <integer name="search_max_results">200</integer>
+    <integer name="search_snippet_chars">40</integer>
+    <integer name="search_min_query_chars">2</integer>
+    <!-- A letter that a keyboard without it cannot type counts as its plain form in a search ("ş" as "s", so "Ayse"
+         finds "Ayşe"). Each item is the letter followed by its plain form; capital letters are folded the same way. -->
+    <string-array name="search_letter_folds" translatable="false">
+        <item>ıi</item>
+        <item>İi</item>
+        <item>şs</item>
+        <item>çc</item>
+        <item>ğg</item>
+        <item>öo</item>
+        <item>üu</item>
+    </string-array>
+
+    <!-- Sleep timer: the choices offered (minutes), the longest custom time and how often the clock is checked. -->
+    <integer-array name="sleep_timer_presets_minutes">
+        <item>15</item>
+        <item>30</item>
+        <item>45</item>
+        <item>60</item>
+        <item>90</item>
+    </integer-array>
+    <integer name="sleep_timer_max_minutes">720</integer>
+    <integer name="sleep_timer_check_ms">15000</integer>
+
+    <!-- Chapters nested deeper than this many levels are indented no further. -->
+    <integer name="chapter_max_indent_levels">4</integer>
+
+    <!-- A bookmark shows this many characters of the marked sentence. -->
+    <integer name="bookmark_snippet_chars">80</integer>
+
+    <!-- While reading aloud the phone is kept awake for the processor (not the screen) so the system does not cut the
+         speech off. The lock is released by itself after this many minutes without a new sentence. -->
+    <integer name="wake_lock_timeout_minutes">30</integer>
+    <string name="wake_lock_tag" translatable="false">BookReader:playback</string>
+
+    <!-- Name of the file that stores the app's own settings (theme, hints). -->
+    <string name="app_settings_file_name" translatable="false">app_settings</string>
+
+    <!-- Headset button: presses that follow each other within this many milliseconds count as one group
+         (one press plays or pauses, two go to the next sentence, three to the previous one). A Bluetooth headset
+         reports a double tap with a delay: the two taps were measured about 640 ms apart, so the time must be well above
+         that. The longer it is, the later a single press acts. -->
+    <integer name="headset_press_window_ms">800</integer>
+
+    <!-- The times (milliseconds, shortest first) offered in Settings for the time above. The labels in strings.xml
+         (headset_press_window_labels) follow this order. The value above should be one of them, so it shows as
+         selected until the user picks another; the user's choice then replaces the value above. -->
+    <integer-array name="headset_press_window_options_ms">
+        <item>500</item>
+        <item>800</item>
+        <item>1100</item>
+    </integer-array>
+
+    <!-- Whether the app takes over the headset buttons (single, double and triple press) until the user changes it in
+         Settings. -->
+    <bool name="headset_buttons_enabled_default">true</bool>
+
+    <!-- Writes every headset button the app receives to the system log under the tag below, to find out why a phone or a
+         headset behaves differently. Only a debug build writes it; a release build never does, whatever this says. -->
+    <bool name="headset_log_enabled">true</bool>
+    <string name="headset_log_tag" translatable="false">HeadsetButton</string>
+
+    <!-- Text shared from another app becomes a book named after the shared title, or else after the first
+         shared_text_title_chars characters of the text. Shared text that holds a web address and no more than
+         shared_link_max_extra_chars other characters (a page title and its link) counts as a shared link, which the
+         app cannot open. -->
+    <integer name="shared_text_title_chars">40</integer>
+    <integer name="shared_link_max_extra_chars">120</integer>
+
+    <!-- Raise this number when the app starts reading more from the book files (author, cover, length): books whose
+         details were read by an older version are then read again once, in the background. -->
+    <integer name="book_details_version">2</integer>
+
+    <!-- Book covers are kept as small JPEG files: the longer edge is cover_max_edge_px pixels, the quality is
+         cover_jpeg_quality percent. An EPUB cover image larger than epub_max_cover_bytes is ignored. -->
+    <integer name="cover_max_edge_px">320</integer>
+    <integer name="cover_jpeg_quality">85</integer>
+    <integer name="epub_max_cover_bytes">8388608</integer>
+
+    <!-- Text the app can leave out when reading aloud. Each can be turned off in Settings; the user's choice then
+         replaces the value here. -->
+    <bool name="skip_urls_default">true</bool>
+    <bool name="skip_headers_footers_default">true</bool>
+    <bool name="skip_footnotes_default">true</bool>
+
+    <!-- PDF headers and footers: a line among the first or last pdf_furniture_edge_lines lines of a page is taken for a
+         header or footer when it also stands among the edge lines of at least pdf_furniture_min_repeats of the pages
+         within pdf_furniture_neighbour_radius pages on either side. Digits do not count (so "Title 12" and "Title 13"
+         match). A line longer than pdf_furniture_max_line_chars is never taken for one. -->
+    <integer name="pdf_furniture_edge_lines">2</integer>
+    <integer name="pdf_furniture_neighbour_radius">2</integer>
+    <integer name="pdf_furniture_min_repeats">2</integer>
+    <integer name="pdf_furniture_max_line_chars">100</integer>
+
+    <!-- PDF footnotes are looked for only in the last part of a page: this percentage of its lines. -->
+    <integer name="pdf_footnote_max_page_percent">40</integer>
+
+    <!-- Pronunciation list: the most rules the user can keep, the longest "written as" and "say as" text, and how long
+         the silence is when a rule leaves nothing to say for a whole sentence. -->
+    <integer name="pronunciation_max_rules">200</integer>
+    <integer name="pronunciation_max_chars">60</integer>
+    <integer name="pronunciation_empty_sentence_pause_ms">100</integer>
+
+    <!-- Remaining reading time. Until the app has measured how fast the voice reads, it assumes this many characters per
+         second at normal speed. A sentence counts as a measurement only if it has at least reading_speed_min_sample_chars
+         characters and took at least reading_speed_min_sample_ms milliseconds; a new measurement moves the stored speed by
+         reading_speed_smoothing_percent percent; speeds outside the two limits are ignored as faulty. -->
+    <integer name="reading_default_chars_per_second">15</integer>
+    <integer name="reading_speed_min_sample_chars">30</integer>
+    <integer name="reading_speed_min_sample_ms">800</integer>
+    <integer name="reading_speed_smoothing_percent">20</integer>
+    <integer name="reading_speed_min_chars_per_second">3</integer>
+    <integer name="reading_speed_max_chars_per_second">80</integer>
+
+    <!-- A remaining time of at least remaining_time_round_from_minutes is shown rounded to remaining_time_round_minutes. -->
+    <integer name="remaining_time_round_minutes">5</integer>
+    <integer name="remaining_time_round_from_minutes">60</integer>
+
+    <!-- While a book is being read the app plays silence itself. The speech engine is another app, and Android 8
+         gives the headset buttons to the app that played sound last. Sample rate (Hz) and length (ms) of the clip. -->
+    <integer name="silent_audio_sample_rate_hz">8000</integer>
+    <integer name="silent_audio_loop_ms">1000</integer>
+
+    <!-- Notification used while the book is being read aloud. -->
+    <string name="playback_channel_id" translatable="false">playback</string>
+    <integer name="playback_notification_id">1001</integer>
+
+    <!-- Books of one kind with the same name: the one added later gets the date it was added behind its name
+         ("Book_2026-10-18"), and a counter if that name is taken as well ("Book_2026-10-18_2"). That is how a backup
+         tells them apart. The date pattern may only use numeric fields (it is read back with a pattern made from it).
+         The name of a backup file uses the same date. -->
+    <string name="duplicate_name_separator" translatable="false">_</string>
+    <string name="date_stamp_pattern" translatable="false">yyyy-MM-dd</string>
+
+    <!-- Backup. The file goes where the user chooses with the system's file picker (phone, SD card, Google Drive...).
+         backup_file_name_format is the suggested name (the date is its argument); backup_mime_type is the type of the
+         file that is created; the file that is restored may have any type, because some places do not know ".json".
+         A file larger than backup_max_bytes (20 MB) is not read. A restore keeps what has no book in the library yet in
+         pending_restore_file_name, in the app's private storage, until that book is added. -->
+    <string name="backup_file_name_format" translatable="false">bookreader-backup_%1$s.json</string>
+    <string name="backup_mime_type" translatable="false">application/json</string>
+    <string-array name="backup_open_mime_types" translatable="false">
+        <item>*/*</item>
+    </string-array>
+    <integer name="backup_max_bytes">20971520</integer>
+    <string name="pending_restore_file_name" translatable="false">pending_restore.json</string>
+
+    <!-- Home screen widget. The cover is shown at most widget_cover_max_edge_px pixels on its longer edge (a widget
+         travels through a size-limited channel to the home screen). A button of the widget that has to load the book
+         first waits at most widget_resume_timeout_ms milliseconds for it. -->
+    <integer name="widget_cover_max_edge_px">192</integer>
+    <integer name="widget_resume_timeout_ms">8000</integer>
+</resources>

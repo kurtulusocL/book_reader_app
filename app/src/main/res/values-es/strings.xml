@@ -1,0 +1,168 @@
+<resources>
+    <string name="app_name">Audiolibro</string>
+
+    <string name="action_continue">Continuar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_previous">Anterior</string>
+    <string name="action_next">Siguiente</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_delete">Eliminar</string>
+
+
+    <string name="error_import_failed">No se pudo agregar este archivo.</string>
+    <string name="error_book_already_added">Ya hay un libro con este nombre en la biblioteca. Para agregarlo de todos modos, usa “Agregar libro” dentro de la aplicación.</string>
+    <string name="book_untitled">Libro sin título</string>
+
+    <string name="page_label">Página %1$d de %2$d</string>
+    <string name="delete_book_title">Eliminar libro</string>
+    <string name="delete_book_message">Se eliminarán “%1$s” y su posición de lectura. Esta acción no se puede deshacer.</string>
+
+    <string name="reader_loading">Abriendo el libro…</string>
+    <string name="reader_page_empty">(Esta página no tiene texto.)</string>
+
+    <string name="action_play">Reproducir</string>
+    <string name="action_pause">Pausar</string>
+    <string name="action_previous_page">Página anterior</string>
+    <string name="action_next_page">Página siguiente</string>
+    <string name="action_previous_sentence">Frase anterior</string>
+    <string name="action_next_sentence">Frase siguiente</string>
+    <string name="action_stop">Detener</string>
+    <string name="action_close">Cerrar</string>
+
+    <string name="playback_channel_name">Lectura en voz alta</string>
+    <string name="now_playing">Escuchando ahora</string>
+    <string name="speed_label">Velocidad: %1$.1fx</string>
+    <string name="reader_language">Idioma: %1$s</string>
+
+    <string name="voice_and_language">Voz e idioma</string>
+    <string name="voice_dialog_title">Voz e idioma</string>
+    <string name="voice_language_title">Idioma del libro (corrígelo si se detectó mal)</string>
+    <string name="voice_language_note">Esto no traduce el libro. Solo cambia el idioma en el que se lee.</string>
+    <string name="voice_voice_title">Voz</string>
+    <string name="voice_automatic">Automática (la mejor disponible)</string>
+    <string name="voice_online">en línea</string>
+    <string name="voice_settings">Configuración de voz</string>
+    <string name="voice_install">Instalar datos de voz</string>
+
+    <string name="error_speech_unavailable">La síntesis de voz no está disponible en este dispositivo.</string>
+    <string name="error_speech_failed">La lectura en voz alta se detuvo por un error de voz.</string>
+    <string name="error_voice_missing">Este dispositivo no tiene una voz para el idioma de este libro. Instala los datos de voz para escuchar.</string>
+
+    <string name="add_book_warning_title">Agregar un libro</string>
+    <string name="add_book_warning_message">Asegúrate de que este libro no se haya agregado antes. Si ya existe y aun así quieres agregar este, elimina primero el libro existente.</string>
+    <string name="error_unsupported_file">Este archivo no es un libro compatible. Formatos compatibles: PDF, EPUB, Word (DOCX) y texto (TXT).</string>
+    <string name="error_open_failed">No se pudo abrir este libro. Puede estar dañado o protegido con contraseña.</string>
+    <string name="library_empty">Aún no hay libros. Agrega un PDF, EPUB, Word o archivo de texto para empezar.</string>
+    <string name="library_select_book">Elegir un libro</string>
+    <string name="library_add_book">Agregar libro</string>
+    <string name="library_importing">Agregando el libro…</string>
+    <string name="reader_text_missing">No se encontró texto. Este libro puede estar formado por imágenes escaneadas.</string>
+    <string name="menu_more">Más opciones</string>
+    <string name="menu_go_to_page">Ir a la página</string>
+    <string name="menu_search">Buscar en el libro</string>
+    <string name="menu_bookmarks">Marcadores</string>
+    <string name="menu_chapters">Capítulos</string>
+    <string name="menu_sleep_timer">Temporizador de sueño</string>
+    <string name="action_add_bookmark">Agregar marcador</string>
+    <string name="action_go">Ir</string>
+    <string name="action_search">Buscar</string>
+    <string name="bookmark_added">Marcador agregado</string>
+    <string name="bookmark_exists">Este lugar ya tiene un marcador</string>
+    <string name="bookmarks_empty">Aún no hay marcadores. Toca el ícono de marcador para marcar la frase que se está leyendo.</string>
+    <string name="bookmark_delete">Eliminar marcador</string>
+    <string name="chapters_empty">Este libro no tiene lista de capítulos.</string>
+    <string name="goto_label">Página (1–%1$d)</string>
+    <string name="page_short">Página %1$d</string>
+    <string name="search_progress">Buscando… página %1$d de %2$d</string>
+    <string name="search_no_results">Sin resultados.</string>
+    <string name="search_too_short">Escribe al menos %1$d caracteres.</string>
+    <string name="search_limit">Solo se muestran los primeros %1$d resultados.</string>
+    <string name="sleep_message">La lectura se pausa al terminar el tiempo. Sin temporizador continúa hasta el final del libro.</string>
+    <string name="sleep_option_minutes">%1$d minutos</string>
+    <string name="sleep_custom_label">Otro (minutos, hasta %1$d)</string>
+    <string name="sleep_start">Iniciar</string>
+    <string name="sleep_turn_off">Desactivar temporizador</string>
+    <string name="sleep_remaining">Se pausará en %1$d min</string>
+    <string name="settings_title">Configuración</string>
+    <string name="theme_title">Tema</string>
+    <string name="theme_system">Igual que el sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="headset_title">Botones de los audífonos</string>
+    <string name="headset_message">Un toque reproduce o pausa, dos pasan a la frase siguiente y tres a la anterior. Si tus audífonos comunican el doble toque con retraso, o el teléfono no distingue los toques, elige un tiempo más largo entre toques.</string>
+    <string name="headset_enabled_title">Usar los botones de los audífonos</string>
+    <string name="headset_enabled_message">Si está desactivado, la aplicación no intenta quitarles los botones a tus otras aplicaciones de música, y un toque que sí le llega solo reproduce o pausa.</string>
+    <string name="headset_press_window_title">Tiempo entre toques</string>
+    <string-array name="headset_press_window_labels">
+        <item>Corto (toques rápidos)</item>
+        <item>Normal (recomendado)</item>
+        <item>Largo (toques lentos, reacción más tardía)</item>
+    </string-array>
+    <string name="skip_title">Texto que no se lee</string>
+    <string name="skip_message">Elige lo que la aplicación omite al leer en voz alta. El cambio se aplica al volver a abrir el libro.</string>
+    <string name="skip_urls_title">Direcciones web</string>
+    <string name="skip_urls_message">En todo tipo de libros.</string>
+    <string name="skip_headers_title">Encabezados y pies de página</string>
+    <string name="skip_headers_message">Solo PDF. Líneas que se repiten en páginas vecinas, como el título del libro.</string>
+    <string name="skip_footnotes_title">Notas al pie</string>
+    <string name="skip_footnotes_message">Solo PDF. Se detectan por su número al final de la página, así que puede pasar alguna por alto o saltarse texto de más.</string>
+    <string name="library_search_hint">Buscar por título o autor</string>
+    <string name="library_filter_all">Todos</string>
+    <string name="library_filter_reading">Leyendo</string>
+    <string name="library_filter_finished">Terminados</string>
+    <string name="library_sort">Ordenar</string>
+    <string name="library_sort_last_opened">Último escuchado</string>
+    <string name="library_sort_added">Fecha en que se agregó</string>
+    <string name="library_sort_name">Nombre (A–Z)</string>
+    <string name="library_sort_author">Autor (A–Z)</string>
+    <string name="library_sort_ascending">Ascendente</string>
+    <string name="library_sort_descending">Descendente</string>
+    <string name="library_no_match">Ningún libro coincide.</string>
+    <string name="book_mark_finished">Marcar como terminado</string>
+    <string name="book_mark_reading">Marcar como no terminado</string>
+    <string name="book_finished_label">Terminado</string>
+    <string name="remaining_less_than_minute">Menos de un minuto</string>
+    <string name="remaining_minutes">~%1$d min restantes</string>
+    <string name="remaining_hours">~%1$d h %2$d min restantes</string>
+    <string name="remaining_hours_only">~%1$d h restantes</string>
+    <string name="pronunciation_title">Pronunciación</string>
+    <string name="pronunciation_message">Indica a la aplicación cómo decir una palabra o una abreviatura, por ejemplo “Dr.” como “Doctor”. Las reglas valen para todos los libros e idiomas y solo cambian lo que se pronuncia, no el texto de la pantalla. No se distingue entre mayúsculas y minúsculas y solo coinciden palabras completas. Agregar una regla para el mismo texto la reemplaza. El cambio se aplica la próxima vez que empiece la lectura.</string>
+    <string name="pronunciation_from_hint">Se escribe</string>
+    <string name="pronunciation_to_hint">Se dice</string>
+    <string name="pronunciation_add">Agregar regla</string>
+    <string name="pronunciation_remove">Quitar regla</string>
+    <string name="pronunciation_rule">%1$s → %2$s</string>
+    <string name="pronunciation_rule_silent">%1$s → (en silencio)</string>
+    <string name="pronunciation_limit">La lista está llena.</string>
+    <string name="shared_text_title">Texto compartido</string>
+    <string name="error_shared_link_only">Solo se compartió un enlace y la aplicación no abre páginas web. Selecciona el texto de la página y compártelo.</string>
+    <string name="background_title">Escuchar con la pantalla apagada</string>
+    <string name="background_message">Algunos teléfonos (Huawei, Xiaomi, Oppo y otros) cierran las aplicaciones en segundo plano para ahorrar batería, lo que puede interrumpir la lectura al apagarse la pantalla. Si ocurre, permite que esta aplicación funcione sin restricciones de batería.</string>
+    <string name="background_status_ok">Las restricciones de batería están desactivadas para esta aplicación.</string>
+    <string name="background_status_restricted">Las restricciones de batería están activadas para esta aplicación.</string>
+    <string name="background_open_battery">Configuración de batería</string>
+    <string name="background_open_app">Configuración de la aplicación</string>
+    <string name="background_hint_message">Si la lectura se detiene al apagarse la pantalla, permite que esta aplicación funcione en segundo plano en la configuración de batería.</string>
+    <string name="background_hint_open">Abrir configuración de batería</string>
+    <string name="backup_title">Copia de seguridad</string>
+    <string name="backup_message">Guarda en un solo archivo, en el lugar que elijas (este teléfono, una tarjeta SD, Google Drive…), tus posiciones de lectura, marcadores, libros terminados y la configuración. Los archivos de los libros no se incluyen porque son grandes: en un teléfono nuevo, tras restaurar, vuelve a agregar tus libros y sus posiciones regresan. Puedes restaurar antes o después de agregar los libros. Para distinguir libros con el mismo nombre, al nombre del que se agrega después se le pone la fecha.</string>
+    <string name="backup_export">Crear copia de seguridad</string>
+    <string name="backup_restore">Restaurar copia de seguridad</string>
+    <string name="backup_working">Procesando…</string>
+    <string name="backup_saved">Copia guardada. Libros: %1$d, marcadores: %2$d.</string>
+    <string name="backup_restored">Restaurado. Libros encontrados en tu biblioteca: %1$d.</string>
+    <string name="backup_restored_waiting">Restaurado. Libros encontrados en tu biblioteca: %1$d. Esperando a que agregues su libro: %2$d.</string>
+    <string name="backup_error_write">No se pudo guardar la copia allí. Elige otro lugar.</string>
+    <string name="backup_error_failed">No se pudo completar la copia de seguridad.</string>
+    <string name="backup_error_read">No se pudo leer el archivo.</string>
+    <string name="backup_error_not_a_backup">Este archivo no es una copia de seguridad de esta aplicación.</string>
+    <string name="backup_error_too_new">Esta copia se hizo con una versión más nueva de la aplicación. Actualízala para restaurarla.</string>
+    <string name="backup_restore_confirm_title">Restaurar copia de seguridad</string>
+    <string name="backup_restore_confirm_message">La configuración y la lista de pronunciación se reemplazan por las del archivo. Los marcadores se suman a los tuyos, y la posición de lectura solo se reemplaza si la del archivo es más reciente. ¿Continuar?</string>
+    <string name="widget_name">Reproductor de audiolibro</string>
+    <string name="widget_description">Portada del libro, reproducir o pausar, frase anterior y siguiente, y un botón que abre tu biblioteca.</string>
+    <string name="widget_empty_title">Aún no hay libros</string>
+    <string name="widget_empty_hint">Toca para agregar un libro</string>
+    <string name="widget_cover_description">Portada del libro</string>
+    <string name="widget_open_library">Abrir biblioteca</string>
+</resources>

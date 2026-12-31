@@ -1,0 +1,168 @@
+<resources>
+    <string name="app_name">Sesli Kitap</string>
+
+    <string name="action_continue">Devam</string>
+    <string name="action_cancel">Vazgeç</string>
+    <string name="action_previous">Önceki</string>
+    <string name="action_next">Sonraki</string>
+    <string name="action_back">Geri</string>
+    <string name="action_delete">Sil</string>
+
+
+    <string name="error_import_failed">Bu dosya eklenemedi.</string>
+    <string name="error_book_already_added">Bu adda bir kitap zaten kütüphanede. Yine de eklemek için uygulamadaki “Kitap ekle” düğmesini kullanın.</string>
+    <string name="book_untitled">Adsız kitap</string>
+
+    <string name="page_label">Sayfa %1$d / %2$d</string>
+    <string name="delete_book_title">Kitabı sil</string>
+    <string name="delete_book_message">“%1$s” ve okuma konumu silinecek. Bu işlem geri alınamaz.</string>
+
+    <string name="reader_loading">Kitap açılıyor…</string>
+    <string name="reader_page_empty">(Bu sayfada metin yok.)</string>
+
+    <string name="action_play">Oynat</string>
+    <string name="action_pause">Duraklat</string>
+    <string name="action_previous_page">Önceki sayfa</string>
+    <string name="action_next_page">Sonraki sayfa</string>
+    <string name="action_previous_sentence">Önceki cümle</string>
+    <string name="action_next_sentence">Sonraki cümle</string>
+    <string name="action_stop">Durdur</string>
+    <string name="action_close">Kapat</string>
+
+    <string name="playback_channel_name">Sesli okuma</string>
+    <string name="now_playing">Şu an dinleniyor</string>
+    <string name="speed_label">Hız: %1$.1fx</string>
+    <string name="reader_language">Dil: %1$s</string>
+
+    <string name="voice_and_language">Ses ve dil</string>
+    <string name="voice_dialog_title">Ses ve dil</string>
+    <string name="voice_language_title">Kitabın dili (yanlış tahmin edildiyse düzelt)</string>
+    <string name="voice_language_note">Bu, kitabı çevirmez. Sadece kitabın hangi dilde okunacağını değiştirir.</string>
+    <string name="voice_voice_title">Ses</string>
+    <string name="voice_automatic">Otomatik (en iyi ses)</string>
+    <string name="voice_online">çevrimiçi</string>
+    <string name="voice_settings">Konuşma ayarları</string>
+    <string name="voice_install">Ses verisi yükle</string>
+
+    <string name="error_speech_unavailable">Bu cihazda konuşma özelliği kullanılamıyor.</string>
+    <string name="error_speech_failed">Bir konuşma hatası nedeniyle sesli okuma durdu.</string>
+    <string name="error_voice_missing">Bu cihazda bu kitabın dili için ses yok. Dinlemek için ses verisini yükleyin.</string>
+
+    <string name="add_book_warning_title">Kitap ekle</string>
+    <string name="add_book_warning_message">Lütfen bu kitabın daha önce eklenmediğinden emin olun. Zaten varsa ve yine de bunu eklemek istiyorsanız önce mevcut kitabı silin.</string>
+    <string name="error_unsupported_file">Bu dosya desteklenen bir kitap değil. Desteklenen biçimler: PDF, EPUB, Word (DOCX) ve metin (TXT).</string>
+    <string name="error_open_failed">Bu kitap açılamadı. Dosya bozuk veya parola korumalı olabilir.</string>
+    <string name="library_empty">Henüz kitap yok. Başlamak için bir PDF, EPUB, Word veya metin dosyası ekleyin.</string>
+    <string name="library_select_book">Kitap seç</string>
+    <string name="library_add_book">Kitap ekle</string>
+    <string name="library_importing">Kitap ekleniyor…</string>
+    <string name="reader_text_missing">Metin bulunamadı. Bu kitap taranmış görüntülerden oluşuyor olabilir.</string>
+    <string name="menu_more">Diğer seçenekler</string>
+    <string name="menu_go_to_page">Sayfaya git</string>
+    <string name="menu_search">Kitapta ara</string>
+    <string name="menu_bookmarks">Yer imleri</string>
+    <string name="menu_chapters">Bölümler</string>
+    <string name="menu_sleep_timer">Uyku zamanlayıcısı</string>
+    <string name="action_add_bookmark">Yer imi ekle</string>
+    <string name="action_go">Git</string>
+    <string name="action_search">Ara</string>
+    <string name="bookmark_added">Yer imi eklendi</string>
+    <string name="bookmark_exists">Bu yer zaten yer imi olarak eklenmiş</string>
+    <string name="bookmarks_empty">Henüz yer imi yok. Okunan cümleyi işaretlemek için yer imi simgesine dokunun.</string>
+    <string name="bookmark_delete">Yer imini sil</string>
+    <string name="chapters_empty">Bu kitapta bölüm listesi yok.</string>
+    <string name="goto_label">Sayfa (1–%1$d)</string>
+    <string name="page_short">Sayfa %1$d</string>
+    <string name="search_progress">Aranıyor… sayfa %1$d / %2$d</string>
+    <string name="search_no_results">Sonuç bulunamadı.</string>
+    <string name="search_too_short">En az %1$d karakter yazın.</string>
+    <string name="search_limit">Yalnızca ilk %1$d sonuç gösteriliyor.</string>
+    <string name="sleep_message">Süre dolunca okuma durur. Zamanlayıcı kurmazsanız kitap bitene kadar devam eder.</string>
+    <string name="sleep_option_minutes">%1$d dakika</string>
+    <string name="sleep_custom_label">Başka (dakika, en çok %1$d)</string>
+    <string name="sleep_start">Başlat</string>
+    <string name="sleep_turn_off">Zamanlayıcıyı kapat</string>
+    <string name="sleep_remaining">%1$d dk sonra duracak</string>
+    <string name="settings_title">Ayarlar</string>
+    <string name="theme_title">Tema</string>
+    <string name="theme_system">Sistemle aynı</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="headset_title">Kulaklık düğmeleri</string>
+    <string name="headset_message">Tek basış oynatır veya duraklatır, iki basış sonraki cümleye, üç basış önceki cümleye geçer. Kulaklığınız çift dokunuşu geç bildiriyorsa ya da telefon basışları ayırt edemiyorsa basışlar arası süreyi uzatın.</string>
+    <string name="headset_enabled_title">Kulaklık düğmelerini kullan</string>
+    <string name="headset_enabled_message">Kapalıyken uygulama düğmeleri diğer müzik uygulamalarınızdan almaya çalışmaz; kendisine ulaşan bir basış yalnızca oynatır veya duraklatır.</string>
+    <string name="headset_press_window_title">Basışlar arası süre</string>
+    <string-array name="headset_press_window_labels">
+        <item>Kısa (hızlı dokunuşlar)</item>
+        <item>Normal (önerilen)</item>
+        <item>Uzun (yavaş dokunuşlar, geç tepki)</item>
+    </string-array>
+    <string name="skip_title">Okunmayacak metinler</string>
+    <string name="skip_message">Uygulamanın sesli okurken neleri atlayacağını seçin. Değişiklik kitap yeniden açıldığında geçerli olur.</string>
+    <string name="skip_urls_title">Web adresleri</string>
+    <string name="skip_urls_message">Her kitap türünde.</string>
+    <string name="skip_headers_title">Sayfa üstbilgi ve altbilgileri</string>
+    <string name="skip_headers_message">Yalnızca PDF. Komşu sayfalarda tekrar eden satırlar, örneğin kitap adı.</string>
+    <string name="skip_footnotes_title">Dipnotlar</string>
+    <string name="skip_footnotes_message">Yalnızca PDF. Sayfanın altında numaralarından bulunur; bazıları kaçabilir, bazen de fazla metin atlanabilir.</string>
+    <string name="library_search_hint">Ada veya yazara göre ara</string>
+    <string name="library_filter_all">Hepsi</string>
+    <string name="library_filter_reading">Okunuyor</string>
+    <string name="library_filter_finished">Bitti</string>
+    <string name="library_sort">Sırala</string>
+    <string name="library_sort_last_opened">Son dinlenen</string>
+    <string name="library_sort_added">Eklenme tarihi</string>
+    <string name="library_sort_name">Ad (A–Z)</string>
+    <string name="library_sort_author">Yazar (A–Z)</string>
+    <string name="library_sort_ascending">Artan</string>
+    <string name="library_sort_descending">Azalan</string>
+    <string name="library_no_match">Eşleşen kitap yok.</string>
+    <string name="book_mark_finished">Bitti olarak işaretle</string>
+    <string name="book_mark_reading">Okunuyor olarak işaretle</string>
+    <string name="book_finished_label">Bitti</string>
+    <string name="remaining_less_than_minute">Bir dakikadan az kaldı</string>
+    <string name="remaining_minutes">~%1$d dk kaldı</string>
+    <string name="remaining_hours">~%1$d sa %2$d dk kaldı</string>
+    <string name="remaining_hours_only">~%1$d sa kaldı</string>
+    <string name="pronunciation_title">Telaffuz</string>
+    <string name="pronunciation_message">Uygulamaya bir kelimenin ya da kısaltmanın nasıl okunacağını söyleyin, örneğin "Dr." için "Doktor". Kurallar tüm kitaplarda ve dillerde geçerlidir; yalnızca seslendirilen metni değiştirir, ekrandaki metni değiştirmez. Büyük/küçük harf fark etmez ve yalnızca tam kelimeler eşleşir. Aynı yazı için yeni kural eklemek eskisini değiştirir. Değişiklik okuma bir sonraki başladığında geçerli olur.</string>
+    <string name="pronunciation_from_hint">Yazılışı</string>
+    <string name="pronunciation_to_hint">Okunuşu</string>
+    <string name="pronunciation_add">Kural ekle</string>
+    <string name="pronunciation_remove">Kuralı sil</string>
+    <string name="pronunciation_rule">%1$s → %2$s</string>
+    <string name="pronunciation_rule_silent">%1$s → (sessiz)</string>
+    <string name="pronunciation_limit">Liste dolu.</string>
+    <string name="shared_text_title">Paylaşılan metin</string>
+    <string name="error_shared_link_only">Yalnızca bir bağlantı paylaşıldı ve uygulama web sayfalarını açmaz. Bunun yerine sayfadaki metni seçip onu paylaşın.</string>
+    <string name="background_title">Ekran kapalıyken dinleme</string>
+    <string name="background_message">Bazı telefonlar (Huawei, Xiaomi, Oppo ve diğerleri) pil tasarrufu için arka plandaki uygulamaları kapatır; bu da ekran kapanınca okumanın kesilmesine yol açabilir. Böyle olursa bu uygulamanın pil kısıtlaması olmadan çalışmasına izin verin.</string>
+    <string name="background_status_ok">Bu uygulama için pil kısıtlaması kapalı.</string>
+    <string name="background_status_restricted">Bu uygulama için pil kısıtlaması açık.</string>
+    <string name="background_open_battery">Pil ayarları</string>
+    <string name="background_open_app">Uygulama ayarları</string>
+    <string name="background_hint_message">Ekran kapanınca okuma duruyorsa pil ayarlarından bu uygulamanın arka planda çalışmasına izin verin.</string>
+    <string name="background_hint_open">Pil ayarlarını aç</string>
+    <string name="backup_title">Yedekleme</string>
+    <string name="backup_message">Okuma konumlarınızı, yer imlerinizi, bitti işaretlerinizi ve ayarlarınızı seçtiğiniz bir yerde (bu telefon, SD kart, Google Drive…) tek dosyaya kaydeder. Kitap dosyaları büyük olduğu için yedeğe girmez: yeni telefonda geri yükledikten sonra kitaplarınızı yeniden ekleyin, konumları geri gelir. Geri yüklemeyi kitapları eklemeden önce de sonra da yapabilirsiniz. Aynı adlı kitapları ayırmak için sonradan eklenenin adına tarih eklenir.</string>
+    <string name="backup_export">Yedek oluştur</string>
+    <string name="backup_restore">Yedekten geri yükle</string>
+    <string name="backup_working">İşleniyor…</string>
+    <string name="backup_saved">Yedek kaydedildi. Kitap: %1$d, yer imi: %2$d.</string>
+    <string name="backup_restored">Geri yüklendi. Kitaplığınızda bulunan kitap: %1$d.</string>
+    <string name="backup_restored_waiting">Geri yüklendi. Kitaplığınızda bulunan kitap: %1$d. Kitabı eklenmeyi bekleyen: %2$d.</string>
+    <string name="backup_error_write">Yedek oraya kaydedilemedi. Başka bir yer seçin.</string>
+    <string name="backup_error_failed">Yedekleme tamamlanamadı.</string>
+    <string name="backup_error_read">Dosya okunamadı.</string>
+    <string name="backup_error_not_a_backup">Bu dosya bu uygulamanın yedeği değil.</string>
+    <string name="backup_error_too_new">Bu yedek uygulamanın daha yeni bir sürümüyle alınmış. Geri yüklemek için uygulamayı güncelleyin.</string>
+    <string name="backup_restore_confirm_title">Yedekten geri yükle</string>
+    <string name="backup_restore_confirm_message">Ayarlar ve telaffuz listesi dosyadakilerle değiştirilir. Yer imleri sizinkilere eklenir; okuma konumu yalnızca dosyadaki daha yeniyse değiştirilir. Devam edilsin mi?</string>
+    <string name="widget_name">Sesli kitap oynatıcı</string>
+    <string name="widget_description">Kitap kapağı, oynat veya duraklat, önceki ve sonraki cümle ve kitaplığınızı açan bir düğme.</string>
+    <string name="widget_empty_title">Henüz kitap yok</string>
+    <string name="widget_empty_hint">Kitap eklemek için dokunun</string>
+    <string name="widget_cover_description">Kitap kapağı</string>
+    <string name="widget_open_library">Kitaplığı aç</string>
+</resources>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Common words of each supported book language. The language of a book is the one whose common
+    words make up the largest share of a text sample. To support another language, add its tag to
+    language_tags, a stop_words_xx list, and a reference to it in language_stop_words (same order).
+-->
+<resources>
+    <string-array name="language_tags" translatable="false">
+        <item>tr</item>
+        <item>en</item>
+        <item>es</item>
+        <item>de</item>
+        <item>fr</item>
+        <item>it</item>
+        <item>pt</item>
+    </string-array>
+
+    <array name="language_stop_words">
+        <item>@array/stop_words_tr</item>
+        <item>@array/stop_words_en</item>
+        <item>@array/stop_words_es</item>
+        <item>@array/stop_words_de</item>
+        <item>@array/stop_words_fr</item>
+        <item>@array/stop_words_it</item>
+        <item>@array/stop_words_pt</item>
+    </array>
+
+    <string-array name="stop_words_tr" translatable="false">
+        <item>ve</item><item>bir</item><item>bu</item><item>da</item><item>de</item><item>için</item>
+        <item>ne</item><item>çok</item><item>ama</item><item>ile</item><item>daha</item><item>gibi</item>
+        <item>ki</item><item>o</item><item>kadar</item><item>sonra</item><item>var</item><item>yok</item>
+        <item>mi</item><item>mı</item><item>mu</item><item>mü</item><item>ben</item><item>sen</item>
+        <item>biz</item><item>siz</item><item>onlar</item><item>her</item><item>ise</item><item>değil</item>
+        <item>ya</item><item>çünkü</item><item>olarak</item><item>olan</item><item>oldu</item><item>ancak</item>
+        <item>fakat</item><item>şey</item><item>bütün</item><item>bile</item><item>hiç</item><item>böyle</item>
+        <item>şu</item><item>kendi</item><item>nasıl</item><item>neden</item><item>zaman</item><item>ona</item>
+        <item>onu</item><item>bana</item><item>beni</item><item>sana</item><item>seni</item><item>bunu</item>
+        <item>bunun</item><item>buna</item><item>şimdi</item><item>hem</item><item>veya</item><item>yani</item>
+        <item>artık</item><item>diye</item><item>göre</item><item>sadece</item><item>hep</item><item>belki</item>
+    </string-array>
+
+    <string-array name="stop_words_en" translatable="false">
+        <item>the</item><item>of</item><item>and</item><item>to</item><item>in</item><item>is</item>
+        <item>it</item><item>that</item><item>was</item><item>he</item><item>for</item><item>on</item>
+        <item>are</item><item>as</item><item>with</item><item>his</item><item>they</item><item>at</item>
+        <item>be</item><item>this</item><item>have</item><item>from</item><item>or</item><item>one</item>
+        <item>had</item><item>by</item><item>but</item><item>not</item><item>what</item><item>all</item>
+        <item>were</item><item>we</item><item>when</item><item>your</item><item>can</item><item>said</item>
+        <item>there</item><item>an</item><item>each</item><item>which</item><item>she</item><item>do</item>
+        <item>how</item><item>their</item><item>if</item><item>will</item><item>up</item><item>other</item>
+        <item>about</item><item>out</item><item>many</item><item>then</item><item>them</item><item>these</item>
+        <item>so</item><item>some</item><item>her</item><item>would</item><item>like</item><item>him</item>
+        <item>into</item><item>has</item><item>more</item><item>been</item><item>who</item><item>my</item>
+        <item>you</item><item>i</item><item>me</item><item>no</item>
+    </string-array>
+
+    <string-array name="stop_words_es" translatable="false">
+        <item>de</item><item>la</item><item>que</item><item>el</item><item>en</item><item>y</item>
+        <item>los</item><item>se</item><item>del</item><item>las</item><item>por</item><item>un</item>
+        <item>para</item><item>con</item><item>no</item><item>una</item><item>su</item><item>al</item>
+        <item>lo</item><item>como</item><item>más</item><item>pero</item><item>sus</item><item>le</item>
+        <item>ya</item><item>fue</item><item>este</item><item>ha</item><item>sí</item><item>porque</item>
+        <item>esta</item><item>entre</item><item>cuando</item><item>muy</item><item>sin</item><item>sobre</item>
+        <item>también</item><item>me</item><item>hasta</item><item>hay</item><item>donde</item><item>quien</item>
+        <item>desde</item><item>todo</item><item>nos</item><item>durante</item><item>todos</item><item>uno</item>
+        <item>les</item><item>ni</item><item>contra</item><item>otros</item><item>ese</item><item>eso</item>
+        <item>ante</item><item>ellos</item><item>esto</item><item>antes</item><item>qué</item><item>unos</item>
+        <item>yo</item><item>otro</item><item>otra</item><item>él</item><item>tanto</item><item>esa</item>
+        <item>estos</item><item>mucho</item><item>nada</item><item>cual</item><item>poco</item><item>ella</item>
+        <item>estar</item><item>era</item><item>son</item><item>es</item><item>tiene</item><item>había</item>
+    </string-array>
+
+    <string-array name="stop_words_de" translatable="false">
+        <item>der</item><item>die</item><item>und</item><item>in</item><item>den</item><item>von</item>
+        <item>zu</item><item>das</item><item>mit</item><item>sich</item><item>des</item><item>auf</item>
+        <item>für</item><item>ist</item><item>im</item><item>dem</item><item>nicht</item><item>ein</item>
+        <item>eine</item><item>als</item><item>auch</item><item>es</item><item>an</item><item>werden</item>
+        <item>aus</item><item>er</item><item>hat</item><item>dass</item><item>sie</item><item>nach</item>
+        <item>wird</item><item>bei</item><item>einer</item><item>um</item><item>am</item><item>sind</item>
+        <item>noch</item><item>wie</item><item>einem</item><item>über</item><item>einen</item><item>so</item>
+        <item>zum</item><item>war</item><item>haben</item><item>nur</item><item>oder</item><item>aber</item>
+        <item>vor</item><item>zur</item><item>bis</item><item>mehr</item><item>durch</item><item>man</item>
+        <item>sein</item><item>wurde</item><item>sei</item><item>ich</item><item>wir</item><item>ihr</item>
+        <item>du</item><item>mich</item><item>dich</item><item>uns</item>
+    </string-array>
+
+    <string-array name="stop_words_fr" translatable="false">
+        <item>le</item><item>la</item><item>les</item><item>de</item><item>des</item><item>du</item>
+        <item>un</item><item>une</item><item>et</item><item>est</item><item>en</item><item>que</item>
+        <item>qui</item><item>dans</item><item>pour</item><item>pas</item><item>sur</item><item>au</item>
+        <item>avec</item><item>ce</item><item>il</item><item>elle</item><item>ne</item><item>se</item>
+        <item>son</item><item>sa</item><item>ses</item><item>plus</item><item>par</item><item>je</item>
+        <item>nous</item><item>vous</item><item>ils</item><item>elles</item><item>mais</item><item>ou</item>
+        <item>où</item><item>comme</item><item>tout</item><item>tous</item><item>cette</item><item>ces</item>
+        <item>être</item><item>avoir</item><item>fait</item><item>aussi</item><item>sans</item><item>sous</item>
+        <item>très</item><item>bien</item><item>même</item><item>était</item><item>avait</item><item>leur</item>
+        <item>leurs</item><item>lui</item><item>l</item><item>d</item><item>qu</item><item>j</item>
+    </string-array>
+
+    <string-array name="stop_words_it" translatable="false">
+        <item>il</item><item>lo</item><item>la</item><item>gli</item><item>le</item><item>di</item>
+        <item>che</item><item>è</item><item>per</item><item>un</item><item>una</item><item>in</item>
+        <item>con</item><item>non</item><item>del</item><item>della</item><item>dei</item><item>delle</item>
+        <item>da</item><item>su</item><item>come</item><item>più</item><item>ma</item><item>anche</item>
+        <item>se</item><item>si</item><item>sono</item><item>ha</item><item>hanno</item><item>mi</item>
+        <item>ti</item><item>ci</item><item>vi</item><item>questo</item><item>questa</item><item>quello</item>
+        <item>quella</item><item>essere</item><item>stato</item><item>era</item><item>molto</item><item>tutto</item>
+        <item>tutti</item><item>perché</item><item>quando</item><item>dove</item><item>chi</item><item>cui</item>
+        <item>suo</item><item>sua</item><item>loro</item><item>noi</item><item>voi</item><item>lui</item>
+        <item>lei</item><item>io</item><item>nel</item><item>nella</item><item>al</item><item>alla</item>
+        <item>dal</item><item>dalla</item><item>sul</item><item>sulla</item><item>cosa</item><item>già</item>
+        <item>ancora</item><item>poi</item><item>sempre</item><item>senza</item><item>tra</item><item>fra</item>
+    </string-array>
+
+    <string-array name="stop_words_pt" translatable="false">
+        <item>de</item><item>que</item><item>do</item><item>da</item><item>em</item><item>um</item>
+        <item>para</item><item>com</item><item>não</item><item>uma</item><item>os</item><item>no</item>
+        <item>se</item><item>na</item><item>por</item><item>mais</item><item>as</item><item>dos</item>
+        <item>como</item><item>mas</item><item>foi</item><item>ao</item><item>ele</item><item>das</item>
+        <item>tem</item><item>seu</item><item>sua</item><item>ou</item><item>ser</item><item>quando</item>
+        <item>muito</item><item>há</item><item>nos</item><item>já</item><item>está</item><item>eu</item>
+        <item>também</item><item>só</item><item>pelo</item><item>pela</item><item>até</item><item>isso</item>
+        <item>ela</item><item>entre</item><item>era</item><item>depois</item><item>sem</item><item>mesmo</item>
+        <item>aos</item><item>ter</item><item>seus</item><item>quem</item><item>nas</item><item>me</item>
+        <item>esse</item><item>eles</item><item>estão</item><item>você</item><item>tinha</item><item>foram</item>
+        <item>essa</item><item>num</item><item>nem</item><item>suas</item><item>meu</item><item>minha</item>
+    </string-array>
+</resources>
